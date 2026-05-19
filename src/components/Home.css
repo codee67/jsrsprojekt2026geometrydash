@@ -1,0 +1,262 @@
+.home {
+    color: white;
+}
+
+/* ALL PAGE SECTIONS */
+.page-section {
+    padding: 70px 10%;
+}
+
+.page-section h2 {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 40px;
+    color: cyan;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 70px;
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+.hero-text h3 {
+    font-size: 30px;
+    color: yellow;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+.hero-btn {
+    margin-top: 30px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 10px;
+    background-color: cyan;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: scale(1.05);
+    background-color: white;
+}
+
+.hero-image {
+    width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px cyan;
+}
+
+.hero-under-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: cyan;
+}
+
+/* ABOUT SECTION */
+.about-section p {
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: center;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* STATS SECTION */
+.stats-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 250px;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.stat-box h1 {
+    color: cyan;
+    font-size: 50px;
+}
+
+/* FEATURES SECTION */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.feature-card h3 {
+    color: yellow;
+    margin-bottom: 15px;
+}
+
+/* DIFFICULTY SECTION */
+.difficulty-section {
+    text-align: center;
+}
+
+.difficulty-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.difficulty-card {
+    width: 230px;
+    padding: 25px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+
+.difficulty-card:hover {
+    transform: translateY(-10px);
+}
+
+.easy {
+    border: 3px solid lime;
+}
+
+.normal {
+    border: 3px solid yellow;
+}
+
+.hard {
+    border: 3px solid orange;
+}
+
+.demon {
+    border: 3px solid red;
+}
+
+/* GAME MODES SECTION */
+.modes-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.modes-list span {
+    background-color: rgba(0, 255, 255, 0.15);
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.modes-list span:hover {
+    background-color: cyan;
+    color: black;
+    transform: scale(1.1);
+}
+
+/* MUSIC SECTION */
+.music-section {
+    text-align: center;
+}
+
+.music-section p {
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.8;
+    font-size: 20px;
+}
+
+.artist-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.artist-list span {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.artist-list span:hover {
+    background-color: cyan;
+    color: black;
+}
+
+/* COMMUNITY SECTION */
+.community-section p {
+    max-width: 1000px;
+    margin: 20px auto;
+    line-height: 1.8;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* WHY PLAYERS LOVE IT SECTION */
+.why-section {
+    text-align: center;
+}
+
+.why-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.why-card {
+    width: 280px;
+    padding: 25px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: scale(1.05);
+}
+
+.why-card h3 {
+    color: cyan;
+}

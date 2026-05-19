@@ -1,0 +1,69 @@
+.levels {
+    text-align: center;
+    padding: 40px;
+}
+
+/* INTRO SECTION */
+.intro {
+    margin-bottom: 100px;
+    margin-top: 100px;
+    background-color: rgba(0, 255, 242, 0.1);
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 40px;
+    padding-bottom: 50px;
+}
+
+.intro h1 {
+    font-size: 40px;
+    color: cyan;
+}
+
+.intro-text {
+    margin: auto;
+    font-size: 25px;
+    line-height: 1.8;
+}
+
+/* LEVELS SECTION */
+.level-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 75%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.level-card:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.02);
+}
+
+.level-card h2 {
+    color: cyan;
+}
+
+.level-image {
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.level-image:hover {
+    transform: scale(3);
+}
+
+/* FEATURED LEVEL SECTION */
+.featured-level {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 60%;
+    margin: 30px auto;
+    margin-top: 100px;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.featured-level h2 {
+    color: yellow;
+}

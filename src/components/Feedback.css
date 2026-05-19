@@ -1,0 +1,104 @@
+.feedback {
+    text-align: center;
+    padding: 30px;
+}
+
+.feedback h2 {
+    color: cyan;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.feedback-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 65%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+/* INTRO */
+.intro-box {
+    background-color: rgba(255, 255, 255, 0.08);
+    width: 70%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+    line-height: 1.8;
+}
+
+.intro-box h3 {
+    color: cyan;
+}
+
+/* STATS */
+.stats-box {
+    margin: 40px auto;
+    width: 75%;
+    text-align: center;
+}
+
+.stats-box h3 {
+    color: yellow;
+    margin-bottom: 20px;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 180px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.stat:hover {
+    transform: scale(1.05);
+}
+
+.stat h2 {
+    color: cyan;
+    font-size: 35px;
+}
+
+/*FORM*/
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.feedback-card input {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.feedback-card button {
+    padding: 10px 25px;
+    background-color: cyan;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.feedback-card button:hover {
+    background-color: white;
+}
+
+/* YOUR ANSWERS */
+.preview {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+}

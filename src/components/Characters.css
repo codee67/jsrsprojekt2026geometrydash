@@ -1,0 +1,135 @@
+/* CHARACTERS */
+.characters {
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+
+.characters h1 {
+    color: cyan;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.characters-text {
+    width: 80%;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.character-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 260px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.character-card:hover {
+    transform: translateY(-10px);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.character-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.character-card img:hover {
+    transform: scale(2.7);
+}
+
+.character-card h2 {
+    color: cyan;
+    margin-top: 10px;
+}
+
+/* ALL SECTIONS */
+.characters .page-section {
+    margin-top: 80px;
+}
+
+.characters .page-section h2 {
+    color: cyan;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.characters .page-section p {
+    max-width: 900px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+/* MODE CARDS */
+.mode-detail-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.mode-detail-card:hover {
+    transform: scale(1.02);
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* DIFFICULTY RANKING */
+.ranking-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+.ranking-card ol {
+    text-align: left;
+    font-size: 20px;
+    line-height: 2;
+}
+
+/* OTHER SECTIONS */
+.speed-section,
+.transition-section,
+.dual-section,
+.community-opinions,
+.importance-section {
+    background-color: rgba(255, 255, 255, 0.05);
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* STRATEGY */
+.strategy-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    width: 70%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.strategy-card:hover {
+    transform: translateY(-8px);
+}

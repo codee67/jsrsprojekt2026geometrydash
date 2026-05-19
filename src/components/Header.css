@@ -1,0 +1,34 @@
+.header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid cyan;
+}
+
+.header h1 {
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+.name {
+    text-align: center;
+    color: rgb(41, 102, 102);
+    font-size: 13px;
+}
+
+.links {
+    margin-top: 35px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: cyan;
+    font-size: 20px;
+}
